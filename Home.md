@@ -4,5 +4,5 @@ If you have resources you'd like to add, please do so via our [Resources Form](h
 
 # Resources
 * [Tampa ArgGIS data](http://city.tampa.opendata.arcgis.com/) - City of Tampa Open Data Share including datasets for Police, Infrastructure, Planning & more
-* [Open Data Sets} (http://opendata.arcgis.com/) - Searchable database across multiple categories of shared data from around the world; includes some Tampa data
+* [Open Data Sets] (http://opendata.arcgis.com/) - Searchable database across multiple categories of shared data from around the world; includes some Tampa data
 * [Civic Dashboards - Florida] (http://catalog.opendata.city/organization/florida) - includes datasets for People, Education, Housing, Safety & Economic Indicators
