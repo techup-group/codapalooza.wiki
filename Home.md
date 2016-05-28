@@ -30,6 +30,7 @@ If you have resources you'd like to add, please do so via our [Resources Form](h
 * [Data.gov Source Code and Issue Tracker] (https://github.com/GSA/data.gov)
 * [US General Services Administration on GitHub] (U.S. General Services Administration )
 * [US Government APIs] (https://theunitedstates.io/APIs/)
+* [Open Skills API] (https://swaggerhub.com/api/matthewgee/openskills/1.0.0) - For the Open Skills project which is working to make public the skills necessary for every job in America—to map the DNA or genome of the U.S. labor market, with the intent of providing high-value information to improve education programs, reduce the skills gap, improve matching efficiency in local labor markets, and promote entrepreneurship.
 
 #How Tos
 
@@ -41,6 +42,8 @@ If you have resources you'd like to add, please do so via our [Resources Form](h
 * [Suntopia] (http://www.suntopia.org/) - Extensive directories of social service programs for individuals and families in need, searchable by zip code & providing the option for families in need to create their own pages with support requests
 * [Healthcare.gov for Developers] (https://www.healthcare.gov/developers/)
 * [GovTrack for Developers] (https://www.govtrack.us/developers) - "Part of GovTrack’s core mission is to make legislative data freely available so that others can build new tools to promote civic education and engagement. GovTrack applies the principles of open data to legislative transparency. We screen scrape a variety of official government websites each day and make the resulting normalized database of legislative information available for free for reuse — in bulk (since 2005) and with an API (since 2012). Our database is the foundation for dozens of other open government websites."
+* [The Opportunity Project] (http://opportunity.census.gov/) - The Opportunity Project expands access to opportunity for all Americans by putting data and digital tools in the hands of families, communities, and local leaders, to help them navigate information about the resources they need to thrive.
+* [Workforce Data Initiative] (http://www.dataatwork.org/) - The Workforce Data Initiative is a partnership between the White House, the University of Chicago, and public and private partners to enable interoperability, facilitate an open taxonomy, and create easy access points for open data underlying jobs, skills, training, and wages.
 
 ##Interesting Websites (and Potentially Useful)
 
