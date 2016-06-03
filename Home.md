@@ -11,6 +11,7 @@ If you have resources you'd like to add, please do so via our [Resources Form](h
 ##2016 Codapalooza NDCH Resources
 
 * [Tampa ArgGIS data](http://city.tampa.opendata.arcgis.com/) - City of Tampa Open Data Share including datasets for Police, Infrastructure, Planning & more
+* [Tampa ArgGIS Codapalooza data](http://arcgis-ext.hillsboroughcounty.org/arcgis/rest/services/CodaPalooza2016) - Hillsborough county special build 
 * [Tampa Bay Homeless Resource Wiki] (http://tampabayhomeless.wikia.com/wiki/Tampa_Bay_Homeless_Resource_Wiki) -The 'Tampa Bay Homeless Resource Wiki is a a collaborative website where advocates, service providers, people in need and people helping those in need can share and find information on services, resources, news and volunteer opportunities to end homelessness in Tampa Bay. It was started by the Homeless Coalition of Hillsborough County to provide a central point of collaboration and a channel to disseminate all types of information and tools to use in helping homeless citizens and meeting the ultimate goal of Places for People - The 10-year Plan to End Homelessness. 
 * [HUD Exchange - Find Housing Assistance and Help for Homeless Persons] (https://www.hudexchange.info/homelessness-assistance/resources-for-homeless-persons/)
 * [SAMHSA - Homelessness Programs and Resources] (http://www.samhsa.gov/homelessness-programs-resources) - Substance Abuse and Mental Health Services Administration resources
